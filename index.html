@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="description" content="IndiaIsHosting - Buy domains, hosting, VPS, servers at best price in India. Fast, secure and reliable hosting provider.">
+<meta name="keywords" content="domain, hosting, VPS, server, buy domain India, web hosting India">
+<meta name="author" content="IndiaIsHosting">
+
+<!-- Open Graph (for WhatsApp/Facebook preview) -->
+<meta property="og:title" content="IndiaIsHosting - Domains & Hosting">
+<meta property="og:description" content="Buy domains & hosting at affordable price in India">
+<meta property="og:image" content="logo.png">
+<meta property="og:type" content="website">
+
+<title>IndiaIsHosting · Domains & Web Hosting</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<style>
+@keyframes float {0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.float {animation: float 4s ease-in-out infinite;}
+
+/* Announcement Bar */
+.announcement-wrapper {width:100%; overflow:hidden; background:#dc2626; color:white; font-weight:600; padding:8px 0;}
+.announcement-track {display:flex; width:max-content; animation:scroll-announcement 20s linear infinite;}
+.announcement-track span {white-space:nowrap; padding:0 40px;}
+@keyframes scroll-announcement {from {transform:translateX(100%);} to {transform:translateX(-100%);}}
+
+/* Dropdown hover fix (click handled in JS) */
+.dropdown {display:none;}
+</style>
+</head>
+<body class="bg-gray-50">
+
+<!-- NAVBAR -->
+<header class="bg-yellow-300 shadow sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <a href="index.html">
+      <img src="logo.png" class="w-32">
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex space-x-6 items-center text-red-600 font-semibold">
+
+      <!-- Domain -->
+      <li class="relative">
+        <button onclick="toggleDropdown('domainDrop')" class="dropbtn">Domain</button>
+        <ul id="domainDrop" class="dropdown absolute left-0 mt-2 w-44 bg-yellow-100 shadow-lg rounded-lg z-50">
+          <li><a href="domain.html" class="block px-4 py-2 hover:bg-yellow-300">Register Domain</a></li>
+          <li><a href="admin.html" class="block px-4 py-2 hover:bg-yellow-300">Admin</a></li>
+         
+        </ul>
+      </li>
+
+      <!-- Hosting -->
+      <li class="relative">
+        <button onclick="toggleDropdown('hostingDrop')" class="dropbtn">Hosting</button>
+        <ul id="hostingDrop" class="dropdown absolute left-0 mt-2 w-44 bg-yellow-100 shadow-lg rounded-lg z-50">
+          <li><a href="hosting.html" class="block px-4 py-2 hover:bg-yellow-300">Shared Hosting</a></li>
+          <li><a href="vps.html" class="block px-4 py-2 hover:bg-yellow-300">VPS Hosting</a></li>
+          <li><a href="dedicated.html" class="block px-4 py-2 hover:bg-yellow-300">Dedicated Server</a></li>
+        </ul>
+      </li>
+
+      <!-- Server -->
+      <li class="relative">
+        <button onclick="toggleDropdown('serverDrop')" class="dropbtn">Server</button>
+        <ul id="serverDrop" class="dropdown absolute left-0 mt-2 w-44 bg-yellow-100 shadow-lg rounded-lg z-50">
+          <li><a href="server.html" class="block px-4 py-2 hover:bg-yellow-300">Linux Server</a></li>
+          <li><a href="windows-server.html" class="block px-4 py-2 hover:bg-yellow-300">Windows Server</a></li>
+        </ul>
+      </li>
+
+      <li><a href="services.html">Services</a></li>
+       <li><a href="a1.html">Builder</a></li>
+       <li><a href="cdashboard.html">Crypto</a></li>
+       <li><a href="a11.html">AI services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+
+    <!-- Mobile Menu Button -->
+    <button id="mobileBtn" class="md:hidden bg-white px-4 py-2 rounded">Menu</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-yellow-100 px-6 pb-4 space-y-2">
+    <div>
+      <button onclick="toggleMobileDropdown('mobileDomain')" class="w-full text-left px-4 py-2 bg-yellow-200 rounded-lg">Domain</button>
+      <div id="mobileDomain" class="hidden pl-4 mt-2 space-y-1">
+        <a href="domain.html" class="block px-4 py-2 hover:bg-yellow-300">Register Domain</a>
+        <a href="domain-pricing.html" class="block px-4 py-2 hover:bg-yellow-300">Pricing</a>
+        <a href="domain-transfer.html" class="block px-4 py-2 hover:bg-yellow-300">Transfer Domain</a>
+      </div>
+    </div>
+    <div>
+      <button onclick="toggleMobileDropdown('mobileHosting')" class="w-full text-left px-4 py-2 bg-yellow-200 rounded-lg">Hosting</button>
+      <div id="mobileHosting" class="hidden pl-4 mt-2 space-y-1">
+        <a href="hosting.html" class="block px-4 py-2 hover:bg-yellow-300">Shared Hosting</a>
+        <a href="vps.html" class="block px-4 py-2 hover:bg-yellow-300">VPS Hosting</a>
+        <a href="dedicated.html" class="block px-4 py-2 hover:bg-yellow-300">Dedicated Server</a>
+      </div>
+    </div>
+    <div>
+      <button onclick="toggleMobileDropdown('mobileServer')" class="w-full text-left px-4 py-2 bg-yellow-200 rounded-lg">Server</button>
+      <div id="mobileServer" class="hidden pl-4 mt-2 space-y-1">
+        <a href="server.html" class="block px-4 py-2 hover:bg-yellow-300">Linux Server</a>
+        <a href="windows-server.html" class="block px-4 py-2 hover:bg-yellow-300">Windows Server</a>
+      </div>
+    </div>
+    <a href="services.html" class="block px-4 py-2 hover:bg-yellow-300">Services</a>
+    <a href="contact.html" class="block px-4 py-2 hover:bg-yellow-300">Contact</a>
+    <a href="login.html" class="block px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">Login</a>
+    <a href="register.html" class="block px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">Register</a>
+  </div>
+</header>
+
+<!-- Announcement Bar -->
+<div class="announcement-wrapper">
+  <div class="announcement-track">
+    <span>🔥 Limited Offer: .COM Domain @ ₹599 Only!</span>
+    <span>🚀 Free SSL with All Hosting Plans</span>
+    <span>🎉 Launch Offer: Website Builder Free for 30 Days</span>
+    <span>💡 24x7 India-Based Support Available</span>
+  </div>
+</div>
+
+<!-- Hero Section -->
+<section class="text-white py-24 text-center relative overflow-hidden bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');">
+  <div class="absolute inset-0 bg-black/60"></div>
+  <div class="max-w-4xl mx-auto relative z-10">
+    <h1 class="text-4xl md:text-6xl font-bold mb-6">Create Your Website in Minutes — No Code Required</h1>
+    <p class="text-lg md:text-xl mb-8">Build, host, and launch your website for growing your business.</p>
+    <a href="builder.html" class="bg-white text-indigo-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 shadow-md">Start Free Trial</a>
+  </div>
+</section>
+
+<!-- Domain Pricing -->
+<section class="py-12 max-w-7xl mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-6">Domain Pricing</h2>
+  <div class="grid md:grid-cols-4 gap-6 text-center">
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-2xl transition flex flex-col">
+      <h3 class="font-bold text-xl mb-2">.in Domains</h3>
+      <p>Register: ₹399</p>
+      <p>Renew: ₹499</p>
+      <button onclick="window.location.href='login.html'" class="mt-auto bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700">Buy Now</button>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-2xl transition flex flex-col">
+      <h3 class="font-bold text-xl mb-2">.com Domains</h3>
+      <p>Register: ₹599</p>
+      <p>Renew: ₹999</p>
+      <button onclick="window.location.href='login.html'" class="mt-auto bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700">Buy Now</button>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-2xl transition flex flex-col">
+      <h3 class="font-bold text-xl mb-2">.net Domains</h3>
+      <p>Register: ₹1,000</p>
+      <p>Renew: ₹1,200</p>
+      <button onclick="window.location.href='login.html'" class="mt-auto bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700">Buy Now</button>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-2xl transition flex flex-col">
+      <h3 class="font-bold text-xl mb-2">.ai Domains</h3>
+      <p>Register: ₹12,000</p>
+      <p>Renew: ₹15,000</p>
+      <button onclick="window.location.href='login.html'" class="mt-auto bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700">Buy Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- JS Scripts -->
+<script>
+// Desktop dropdown
+function toggleDropdown(id){
+  document.querySelectorAll('.dropdown').forEach(d => {
+    if(d.id !== id) d.style.display = 'none';
+  });
+  const el = document.getElementById(id);
+  el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+}
+
+// Click outside to close
+document.addEventListener('click', function(e){
+  if(!e.target.closest('.dropbtn')){
+    document.querySelectorAll('.dropdown').forEach(d=>d.style.display='none');
+  }
+});
+
+// Mobile menu toggle
+const mobileBtn = document.getElementById('mobileBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+mobileBtn.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+
+function toggleMobileDropdown(id){
+  const el = document.getElementById(id);
+  el.classList.toggle('hidden');
+}
+</script>
+
+</body>
+</html>
